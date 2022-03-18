@@ -4,7 +4,7 @@
 <tr class="header">
 <th>Visual FB Editor</th>
 <th>MyFbFramework</th>
-<th>fbc</th>
+<th>FreeBASIC Compiler</th>
 </tr>
 </thead>
 <tbody>
