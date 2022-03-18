@@ -51,17 +51,17 @@
 <tr class="even">
 <td>1.2.2</td>
 <td>1.2.2</td>
-<td>1.07.1</td>
+<td>1.06.0</td>
 </tr>
 <tr class="even">
 <td>1.2.1</td>
 <td>1.2.1</td>
-<td>1.07.1</td>
+<td>1.06.0</td>
 </tr>
 <tr class="even">
 <td>1.2.0</td>
 <td>1.2.0</td>
-<td>1.07.1</td>
+<td>1.06.0</td>
 </tr>
 <tr class="even">
 <td>1.1.0</td>
