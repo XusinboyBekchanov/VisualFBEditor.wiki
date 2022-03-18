@@ -70,37 +70,27 @@
 </tr>
 <tr class="even">
 <td>1.0.3.42</td>
-<td>1.0.0</td>
+<td>1.0.2.21</td>
 <td>1.05.0</td>
 </tr>
 <tr class="even">
 <td>1.0.2.1723</td>
-<td>1.0.0</td>
+<td>1.0.2.21</td>
 <td>1.05.0</td>
 </tr>
 <tr class="even">
 <td>1.0.2.1400</td>
-<td>1.0.0</td>
+<td>1.0.2.1</td>
 <td>1.05.0</td>
 </tr>
 <tr class="even">
 <td>1.0.2.1398</td>
-<td>1.0.0</td>
+<td>1.0.2</td>
 <td>1.05.0</td>
 </tr>
 <tr class="even">
 <td>1.0.2.1389</td>
-<td>1.0.0</td>
-<td>1.05.0</td>
-</tr>
-<tr class="even">
-<td>1.0.2.21</td>
-<td>1.0.2.21</td>
-<td>1.05.0</td>
-</tr>
-<tr class="even">
-<td>1.0.2.1</td>
-<td>1.0.2.1</td>
+<td>1.0.2</td>
 <td>1.05.0</td>
 </tr>
 <tr class="even">
