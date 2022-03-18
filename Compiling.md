@@ -18,6 +18,106 @@
 <td>1.2.9</td>
 <td>1.08.1</td>
 </tr>
+<tr class="even">
+<td>1.2.8</td>
+<td>1.2.8</td>
+<td>1.07.3</td>
+</tr>
+<tr class="even">
+<td>1.2.7</td>
+<td>1.2.7</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.6</td>
+<td>1.2.6</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.5</td>
+<td>1.2.5</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.4</td>
+<td>1.2.4</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.3</td>
+<td>1.2.3</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.2</td>
+<td>1.2.2</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.1</td>
+<td>1.2.1</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.2.0</td>
+<td>1.2.0</td>
+<td>1.07.1</td>
+</tr>
+<tr class="even">
+<td>1.1.0</td>
+<td>1.1.0</td>
+<td>1.06.0</td>
+</tr>
+<tr class="even">
+<td>1.0.3.42</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.1723</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.1400</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.1398</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.1389</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.21</td>
+<td>1.0.2.21</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2.1</td>
+<td>1.0.2.1</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.2</td>
+<td>1.0.2</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.1</td>
+<td>1.0.1</td>
+<td>1.05.0</td>
+</tr>
+<tr class="even">
+<td>1.0.0</td>
+<td>1.0.0</td>
+<td>1.05.0</td>
+</tr>
 </tbody>
 </table>
 
