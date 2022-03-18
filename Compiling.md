@@ -1,4 +1,4 @@
-#### Version Compatibility
+### Version Compatibility
 <table>
 <thead>
 <tr class="header">
@@ -111,7 +111,7 @@
 </tbody>
 </table>
 
-#### Compilation:
+### Compilation:
 
 To compile use the following command lines:
 
