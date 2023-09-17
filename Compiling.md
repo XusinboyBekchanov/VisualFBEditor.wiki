@@ -9,6 +9,11 @@
 </thead>
 <tbody>
 <tr class="even">
+<td>1.3.5</td>
+<td>1.3.5</td>
+<td>1.10.0</td>
+</tr>
+<tr class="even">
 <td>1.3.4</td>
 <td>1.3.4</td>
 <td>1.09.0</td>
